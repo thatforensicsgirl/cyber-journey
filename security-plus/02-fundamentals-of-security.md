@@ -1,7 +1,7 @@
 # Section 2: Fundamentals of Security
 
 ## Fundamentals of Security
-- Key idea: You can't stop threats from existing, but you can fix your weaknesses. Less weakness = less risk. Friction will always exists between system security and usability
+- Key idea: Less weakness = less risk. Friction will always exist between system security and usability
 - My forensics connection: Many of the devices I examine show the trade-off between security and convenience: things like saved passwords, auto-login and cloud sync make life easier for users, and they also leave data behind.
 ## Threats and Vulnerabilities
 - Threat (what it is): anything that has the potential to cause harm to a system
